@@ -1,0 +1,15 @@
+torch
+sentence-transformers
+transformers~=4.57
+einops
+# tree_sitter_languages is not available for Python 3.13;
+# use tree-sitter + tree-sitter-java directly instead:
+tree-sitter
+tree-sitter-java
+faiss-cpu
+numpy
+networkx
+pydantic>=2
+langchain
+langchain-anthropic
+langgraph

@@ -1,0 +1,6 @@
+data/raw/
+artifacts/
+__pycache__/
+*.pyc
+*.pyo
+.env
